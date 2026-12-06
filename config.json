@@ -1,6 +1,6 @@
 {
-  "StationaryTarget": 54,
-  "Stationary_cm_energy": 55,
+  "StationaryTarget": 254,
+  "Stationary_cm_energy": 255,
   "Moving_target": 5,
   "Moving_cm_energy": 5
 }
